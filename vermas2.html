@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/vermas2.css">
+    <link rel="icon" href="Img/Logo-modified.ico" type="image/x-icon">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>BIParck</title>
+</head>
+
+<body>
+
+    <div class="Cabeza">
+        <a href="index.html"><img class="Logotipo" src="Img/Logo.png" alt="Logo"></a>
+        <h1 class="Titulos">BIPARCK</h1>
+        <h5 class="Subtitulo">BUSQUEDA E IDENTIFICACION DE PARQUEOS</h5>
+        <h1></h1>
+    </div>
+    <nav id='menu'>
+        <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+            <li>
+                <a class='dropdown-arrow' href='Nosotros.html'>Sobre nosotros</a>
+                <ul class='sub-menus'>
+                    <li><a href='Nosotros.html'><i class="fa-solid fa-magnifying-glass"
+                                style="color: #ff7b00;"></i>¿Quienes somos?</a></li>
+                    <li><a href='#nuestras'>Misíon</a></li>
+                    <li><a href='#nuestras'>Visión</a></li>
+                    <li><a href='#nuestras'>Valores</a></li>
+                </ul>
+            </li>
+            <li><a href='Educacion.html'>Noticias</a></li>
+            <li>
+                <a class='dropdown-arrow' href='http://'>Lista de Aparcamientos</a>
+                <ul class='sub-menus'>
+                    <li><a href='http://'>Piantini</a></li>
+                    <li><a href='http://'>Naco</a></li>
+                    <li><a href='http://'>Ensanches Paraíso</a></li>
+                    <li><a href='http://'>Ensanche Serrallés</a></li>
+                </ul>
+            </li>
+            </li>
+            <li class="registrate"><a href='registro.html'>Registrarse</a></li>
+            <li>
+        </ul>
+    </nav>
+    <div class="seccion3">
+        <div class="titulo3">
+            <h1>Testimonios de los clientes</h1>
+        </div>
+        <hr class="linea">
+    <div class="search-box">
+        <input id="nombre" class="search-txt" type="text" name="" placeholder="Nombre">
+        <input id="comentario" class="search-txt" type="text" name="" placeholder="Comentarios">
+        <a class="search-btn" href="#" onclick="agregarComentario()">
+            <i class='bx bxs-comment-add bx-fade-up'></i>
+        </a>
+    </div>
+    <div id="area-comentarios" class="contenedor-testimonio"></div>
+</div>
+    <script>
+        function agregarComentario() {
+            // Obtener los valores de los campos de nombre y comentario
+            const nombre = document.getElementById('nombre').value;
+            const comentario = document.getElementById('comentario').value;
+
+            // Verificar que los campos no estén vacíos
+            if (nombre === "" || comentario === "") {
+                alert("Por favor, complete ambos campos.");
+                return;
+            }
+
+            // Crear un nuevo elemento de comentario
+            const nuevoComentario = document.createElement('div');
+            nuevoComentario.classList.add('test');
+
+            // Crear el contenido del comentario
+            const contenidoComentario = `
+        <div class="img-test">
+            <img src="Img/icon.png" alt="" width="80" height="80">
+        </div>
+        <p>${comentario}</p>
+        <div class="names">
+            <h2>${nombre}</h2>
+        </div>
+        <div class="calificacion">
+            <input value="5" name="calificacion" id="star5" type="radio">
+            <label for="star5"></label>
+            <input value="4" name="calificacion" id="star4" type="radio">
+            <label for="star4"></label>
+            <input value="3" name="calificacion" id="star3" type="radio">
+            <label for="star3"></label>
+            <input value="2" name="calificacion" id="star2" type="radio">
+            <label for="star2"></label>
+            <input value="1" name="calificacion" id="star1" type="radio">
+            <label for="star1"></label>
+                      
+          </div>
+    `;
+
+            // Asignar el contenido al nuevo elemento de comentario
+            nuevoComentario.innerHTML = contenidoComentario;
+
+            // Agregar el nuevo comentario al área de comentarios
+            document.getElementById('area-comentarios').appendChild(nuevoComentario);
+
+            // Limpiar los campos de entrada
+            document.getElementById('nombre').value = "";
+            document.getElementById('comentario').value = "";
+        }
+
+    </script>
+</body>
+
+</html>

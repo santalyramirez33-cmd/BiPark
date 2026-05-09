@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIPARCK Mapa</title>
+
+    <link rel="stylesheet" href="mapa.css">
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+    <!-- Leaflet JS -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+</head>
+
+<body>
+
+    <header>
+
+        <a href="index.html">
+            <img class="Logotipo" src="Img/Logo.png" alt="Logo BIPARCK">
+        </a>
+
+        <a href="index.html">
+            <button id="home-button">Inicio</button>
+        </a>
+
+        <select id="select-parck">
+            <option value="">Seleccione parqueo</option>
+            <option value="18.4990000,-69.9900000">Parqueo 1</option>
+            <option value="18.5000000,-69.9800000">Parqueo 2</option>
+            <option value="18.5010000,-69.9700000">Parqueo 3</option>
+            <option value="18.4980000,-69.9600000">Parqueo 4</option>
+            <option value="18.47226168153056,-69.88548705644381">Parqueo 5</option>
+        </select>
+
+        <input id="search-box" type="search" placeholder="Buscar parqueo">
+
+    </header>
+
+    <div id="principal">
+
+        <div id="map-container">
+            <div id="map"></div>
+        </div>
+
+        <aside>
+
+            <section id="menu">
+
+                <div id="noticias">
+
+                    <h2 id="Titulo-Noticiero">NOTICIAS</h2>
+
+                    <a href="noticias2.html">
+                        <button class="Noticiero">Noticia 1</button>
+                    </a>
+
+                    <a href="noticias2.html">
+                        <button class="Noticiero">Noticia 2</button>
+                    </a>
+
+                    <a href="noticias2.html">
+                        <button class="Noticiero">Noticia 3</button>
+                    </a>
+
+                </div>
+
+                <a href="noticias2.html">
+                    <button id="another-page-button">Ver más</button>
+                </a>
+
+                <a href="Educacion.html">
+                    <button id="education-button">Botón a educación vial</button>
+                </a>
+
+            </section>
+
+        </aside>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-sm-12 col-md-6">
+
+                    <h6>Acerca de</h6>
+
+                    <p class="text-justify">
+                        En nuestro sitio web encontrarás una solución integral para tus necesidades de estacionamiento en entornos urbanos.
+                    </p>
+
+                </div>
+
+                <div class="col-xs-6 col-md-3">
+
+                    <h6>Otros Links</h6>
+
+                    <ul class="footer-links">
+                        <li><a href="Nosotros2.html">Acerca de</a></li>
+                        <li><a href="#">Contáctanos</a></li>
+                        <li><a href="#">Política de privacidad</a></li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+        </div>
+
+        <div class="container">
+
+            <div class="row">
+
+                <div class="col-md-8 col-sm-6 col-xs-12">
+
+                    <p class="copyright-text">
+                        Copyright &copy; 2024 by BIPARCK.
+                    </p>
+
+                    <p>Búsqueda e identificación de parqueos</p>
+
+                    <img src="Img/Logo.png" class="logofooter" alt="Logo footer">
+
+                </div>
+
+                <div class="col-md-4 col-sm-6 col-xs-12">
+
+                    <ul class="social-icons">
+
+                        <li><a class="facebook" href="#"><i class='bx bxl-facebook'></i></a></li>
+
+                        <li><a class="twitter" href="#"><i class='bx bxl-twitter'></i></a></li>
+
+                        <li>
+                            <a class="dribbble" href="https://www.instagram.com/biye_parck?igsh=MXFnb2dtejJ0cDR6ag==">
+                                <i class='bx bxl-instagram'></i>
+                            </a>
+                        </li>
+
+                        <li><a class="linkedin" href="#"><i class='bx bxl-linkedin'></i></a></li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="mapa.js"></script>
+
+</body>
+</html>

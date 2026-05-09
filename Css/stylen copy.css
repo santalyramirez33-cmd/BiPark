@@ -1,0 +1,236 @@
+*{
+    background-color:#056B8B;
+    position: relative;
+}
+
+body::-webkit-scrollbar{
+    width: 7px;
+}
+
+body::-webkit-scrollbar-thumb{
+    background: #FF6F06;
+    border-radius: 10px;
+}
+
+
+.titulo{
+    color: #FF6F06;
+    font-size: 36px;
+}
+
+.contactos{
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    left: 590px;
+    padding: 5%;
+ 
+}
+
+.linea-diagonal{
+    position: absolute;
+    width: 1000px;
+    height: 80px;
+    transform: rotate(-45deg);
+    background-color: #FF6F06;
+    top: 0%;
+    left: -506px;
+}
+
+.linea-diagonal2{
+    position: absolute;
+    width: 1000px;
+    height: 80px;
+    transform: rotate(-45deg);
+    background-color: #FF6F06;
+    top: 200px;
+    left: -506px;
+}
+
+
+
+
+.logo{
+    width: 200px;
+    height: 200px;
+    border-radius: 55%;
+    position: relative;
+    top: 20px;
+    left: 0;
+    right: 40px;
+    z-index: 1;
+}
+
+.img-servicio{
+    position: absolute;
+    top: 100%;
+    z-index: -1;
+}
+/*boton de salir */
+.regresar{
+    position: absolute;
+    
+    font-size: 36px;
+    top: 10px;
+    left: 1350px;
+    z-index: 1;
+    text-decoration: none;
+   
+}
+
+/* From Uiverse.io by vinodjangid07 */ 
+.Btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition-duration: .3s;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    background: transparent;
+    border: 2px solid #FF6F06(255, 153, 0) ;
+    backdrop-filter: blur(20px) ;
+  }
+  
+  /* plus sign */
+  .sign {
+    width: 100%;
+    transition-duration: .3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .sign svg {
+    width: 17px;
+  }
+  
+  .sign svg path {
+    fill: white;
+  }
+  /* text */
+  .text {
+    position: absolute;
+    right: 0%;
+    width: 0%;
+    opacity: 0;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 600;
+    transition-duration: .3s;
+  }
+  /* hover effect on button width */
+  .Btn:hover {
+    width: 125px;
+    border-radius: 40px;
+    transition-duration: .3s;
+  }
+  
+  .Btn:hover .sign {
+    width: 30%;
+    transition-duration: .3s;
+    padding-left: 20px;
+  }
+  /* hover effect button's text */
+  .Btn:hover .text {
+    opacity: 1;
+    width: 70%;
+    transition-duration: .3s;
+    padding-right: 10px;
+  }
+  /* button click effect*/
+  .Btn:active {
+    transform: translate(2px ,2px);
+  }
+
+.regresar:hover {
+    color: #FF6F06;
+  }
+
+.direccion{
+    color: #FF6F06;
+    font-size: 28px;
+}
+
+
+.icon1{
+    position: absolute;
+    top: 90px;
+    left: -35px;
+    color: #ffff;
+    font-size: 30px;
+}
+
+
+.icon2{
+    position: absolute;
+    top: 230px;
+    left: -35px;
+    color: #ffff;
+    font-size: 30px;
+}
+
+.icon3{
+    position: absolute;
+    top: 335px;
+    left: -35px;
+    color: #ffff;
+    font-size: 30px;
+}
+
+.dire{
+    color: white;
+    font-size: 24px;
+}
+
+.Telefono{
+    color: #FF6F06;
+    font-size: 28px;
+}
+
+.num{
+    color: white;
+    font-size: 24px;
+}
+.Email{
+    color:#FF6F06;
+    font-size: 28px;
+}
+.email{
+    color: white;
+    font-size: 24px;
+}
+
+.Social{
+    color: #FF6F06;
+    font-size: 28px;
+}
+
+
+
+.iconos {
+    list-style: none;
+    padding: 0;
+  }
+
+  .iconos li {
+    display: inline-block;
+    margin-right: 10px;
+  }
+
+  .iconos {
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .iconos:hover {
+    color: #FF6F06;
+  }
+

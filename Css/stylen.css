@@ -1,0 +1,67 @@
+*{
+    background-color: black;
+}
+
+.titulo{
+    color: #FF911E;
+    font-size: 36px;
+}
+
+.Telefono{
+    color: #FF911E;
+    font-size: 28px;
+}
+
+.num{
+    color: white;
+    font-size: 24px;
+}
+.Email{
+    color:#FF911E;
+    font-size: 28px;
+}
+.email{
+    color: white;
+    font-size: 24px;
+}
+
+.Social{
+    color: #FF911E;
+    font-size: 28px;
+}
+.contactos{
+    position: absolute;
+    top: 100px;
+    right: 250px;
+
+    
+}
+
+
+.iconos {
+    list-style: none;
+    padding: 0;
+  }
+
+  .iconos li {
+    display: inline-block;
+    margin-right: 10px;
+  }
+
+  .iconos {
+    color: white;
+    font-size: 30px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+  }
+
+  .iconos:hover {
+    color: #FF911E;
+  }
+
+.img{
+    position: absolute;
+    top: 0%;
+    right: 230px;
+
+}

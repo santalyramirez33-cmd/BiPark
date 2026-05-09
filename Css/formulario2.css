@@ -1,0 +1,188 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: "Montserrat", serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url(../Img/tr.png);
+    background-size: cover;
+}
+
+.contenedor{
+    display: flex;
+    border-radius: 20px;
+    height: 500px;
+    max-width: 900px;
+    transition: all 1s ease;
+    margin: 10px;
+}
+
+.informacion{
+    display: flex;
+    width: 40%;
+    align-items: center;
+    text-align: center;
+    background-color: #F27C19 ;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+.sub-info{
+    width: 100%;
+    padding: 0 30px;
+}
+
+.sub-info h2{
+    font-size: 2.5rem;
+    color: 333;
+}
+
+.sub-info p{
+    margin: 15px 0;
+    color: #555;
+}
+
+.sub-info input{
+    background-color: transparent;
+    outline: none;
+    border: solid 2px #056B8B;
+    border-radius: 20px;
+    padding: 10px 20px;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color .3s ease;
+}
+
+.sub-info input:hover{
+    background-color: #056B8B;
+    border: none;
+    color: #000;
+}
+
+.formulario-info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    text-align: center;
+    background-color: #056B8B;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+.sub-form{
+    padding: 0 30px;
+}
+
+.sub-info h2{
+    color: #333;
+    font-size: 2rem;
+}
+
+.sub-info p{
+    color: #555;
+}
+
+.iconos{
+    margin: 15px 0;
+}
+
+.iconos i{
+    border-radius: 50%;
+    padding: 10px;
+    cursor: pointer;
+    margin: 0 20px;
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.iconos i:hover{
+    background-color: #F27C19;
+    color: #fff;
+}
+
+.form{
+    margin: 30px 0 0 0;
+}
+
+.form label{
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    padding: 0 10px;
+}
+
+.form label input{
+    width: 100%;
+    padding: 10px;
+    background-color: #065e79;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    color: #333;
+}
+
+.form label i{
+    color: #a7a7a7;
+}
+
+.form input[type="submit"] {
+    background-color: #F27C19;
+    color: #fff;
+    border-radius: 20px;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin: 10px;
+    transition: 0.3s ease;
+}
+
+.form input[type="submit"]:hover {
+    background-color: #056B8B;
+}
+
+.hide{
+    position: absolute;
+    transform: translateY(-300%);
+}
+
+@media screen and (max-width:750px) {
+    html{
+        font-size: 12px;
+    }
+    
+}
+
+@media screen and (max-width:580px) {
+    html{
+        font-size: 10px;
+    }
+    .contenedor{
+        height: auto;
+        flex-direction: column;
+    }
+
+    .informacion{
+        width: 100%;
+        padding: 20px;
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+    }
+
+    .formulario-info{
+        width: 100%;
+        padding: 20px;
+        border-bottom-left-radius: 20px;
+        border-top-right-radius: 0;
+
+    }
+}
+

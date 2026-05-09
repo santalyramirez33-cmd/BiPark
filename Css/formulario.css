@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(../Img/tr.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+}
+
+
+
+.contenedor{
+    width: 420px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .2) ;
+    backdrop-filter: blur(20px) ;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color: #F27C19;
+    border-radius: 20px;
+    padding: 30px 40px;
+}
+
+.contenedor h1{
+    font-size: 36px;
+    text-align: center;
+}
+
+.contenedor .input-box{
+    position: relative;
+    width: 100%;
+    height: 50px;
+    margin: 30px 0;
+}
+
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid  rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+.input-box input::placeholder{
+    color: #fff;
+}
+
+.input-box i{
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.pass{
+    cursor: pointer;
+}
+
+.contenedor .recuerdame{
+    display: flex;
+    justify-content: space-around;
+    font: 14.5px;
+    margin: -15px 0 15px;
+}
+
+.recuerdame label input{
+    accent-color: #fff;
+    margin-right: 3px;
+
+}
+
+.recuerdame a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.recuerdame a:hover{
+    text-decoration: underline;
+}
+
+.checkbox-container {
+    display: inline-block;
+    position: relative;
+    padding-left: 35px;
+    margin-bottom: 12px;
+    margin-right: 0%;
+    cursor: pointer;
+    font-size: 16px;
+    color: #fff;
+    user-select: none;
+  }
+  
+  .custom-checkbox {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+    height: 0;
+    width: 0;
+  }
+  
+  .checkmark {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 15px;
+    width: 15px;
+    background-color: #eee;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  }
+  
+  .checkmark:after {
+    content: "";
+    position: absolute;
+    display: none;
+    left: 4px;
+    top: 0px;
+    width: 5px;
+    height: 5px;
+    border: solid white;
+    border-width: 0 3px 3px 0;
+    transform: rotate(45deg);
+  }
+  
+  .custom-checkbox:checked ~ .checkmark {
+    background-color: #F27C19;
+    box-shadow: 0 3px 7px rgba(33, 150, 243, 0.3);
+  }
+  
+  .custom-checkbox:checked ~ .checkmark:after {
+    display: block;
+  }
+  
+  @keyframes checkAnim {
+    0% {
+      height: 0;
+    }
+  
+    100% {
+      height: 10px;
+    }
+  }
+  
+  .custom-checkbox:checked ~ .checkmark:after {
+    animation: checkAnim 0.2s forwards;
+  }
+  
+
+.contenedor .btn{
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline:none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.contenedor .btn:hover{
+    background: darkorange;
+    color: #fff;
+    transition: 0.50s; 
+}
+
+.contenedor .link-registro{
+    font-size: 14.5px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.link-registro p a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link-registro p a:hover{
+    text-decoration: underline;
+}

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/style.css">
+    <link rel="icon" href="Img/Logo-modified.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>BIParck</title>
+</head>
+<body>
+  
+  <div class="Cabeza">
+    <a href="index.html"><img class="Logotipo"  src="Img/Logo.png" alt="Logo"></a>
+    
+    <h1 class="Titulos">BIPARCK</h1>
+    <h5 class="Subtitulo">BUSQUEDA E IDENTIFICACION DE PARQUEOS</h5>
+    <h1></h1>
+ </div>
+ <nav id='menu'>
+    <input type='checkbox' id='responsive-menu' onclick='updatemenu()'><label></label>
+    <ul>
+       <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+       <li>
+          <a class='dropdown-arrow'>Sobre nosotros</a>
+          <ul class='sub-menus'>
+             <li><a href="Nosotros.html"><i  class="fa-solid fa-magnifying-glass" style="color: #ff7b00;"></i>¿Quienes somos?</a></li>
+             <li><a href='#nuestras'>Misíon</a></li>
+             <li><a href='#nuestras'>visíon</a></li>
+             <li><a href='#nuestras'>Valores</a></li>
+          </ul>
+       </li>
+       <li><a href='noticias.html'>Noticias</a></li>
+       <li>
+          <a class='dropdown-arrow' >Lista de Aparcamientos</a>
+          <ul class='sub-menus'>
+             <li><a href='http://'>Piantini</a></li>
+             <li><a href='http://'>Naco</a></li>
+             <li><a href='http://'>Ensanches Paraíso</a></li>
+             <li><a href='http://'>Ensanche Serrallés</a></li>
+          </ul>
+       </li>
+      </li>
+      <li><a href='Educacion.html'>Educacion Vial</a></li>
+     
+      <li>
+       
+    </ul>
+ </nav>
+ <div class="INICIO">
+ <div class="contenedor-inicial">
+    
+ </div>
+ <div class="Buscador">
+  <form action="index.html">
+     <input type="search" name="busquedemapa" placeholder="A DONDE VAS?">
+     <input type="submit" name="buscar">
+  </form>
+</div>
+</div>
+ <div class="contenedor-postinicial">
+  <img class="BIParck-img-inicio" src="Img/Logo.png" alt="">
+  <h1 class="titulo-bienvenida">Bienvenido a  BIPARCK</h1>
+  <P class="titulo-bienvenida2">Cambiando la Manera en que Vives tu Ciudad, un Estacionamiento a la Vez</P>
+ </div>
+ <div class="carousel">
+    <div class="carousel-inner">
+       <div class="carousel-item">
+          <img src="Img/7.png" alt="Imagen 1">
+       </div>
+       <div class="carousel-item">
+          <img src="Img/3.png" alt="Imagen 2">
+       </div>
+       <div class="carousel-item">
+          <img src="Img/4.png" alt="Imagen 3">
+       </div>
+       <div class="carousel-item">
+          <img src="Img/5.png" alt="Imagen 4">
+       </div>
+       <div class="carousel-item">
+         <img src="Img/1.png" alt="Imagen 5">
+      </div>
+      <div class="carousel-item">
+       <img src="Img/2.png" alt="Imagen 6">
+    </div>
+    <div class="carousel-item">
+     <img src="Img/6.png" alt="Imagen 7">
+  </div>
+  <div class="carousel-item">
+   <img src="Img/8.png" alt="Imagen 8">
+</div>
+    </div>
+    <div class="carousel-btn carousel-prev">&#10094;</div>
+    <div class="carousel-btn carousel-next">&#10095;</div>
+ </div>
+ <!--JAVASCRIP DEL CARRUSEL-->
+ <script>
+    const carousel = document.querySelector('.carousel');
+    const carouselInner = carousel.querySelector('.carousel-inner');
+    const prevBtn = carousel.querySelector('.carousel-prev');
+    const nextBtn = carousel.querySelector('.carousel-next');
+    const carouselItems = carousel.querySelectorAll('.carousel-item');
+    
+    let currentIndex = 0;
+    const totalItems = carouselItems.length;
+    
+    function goToIndex(index) {
+        if (index < 0 || index >= totalItems) return;
+    
+        currentIndex = index;
+        const translateXValue = -currentIndex * 100 + '%';
+        carouselInner.style.transform = `translateX(${translateXValue})`;
+    }
+    
+    function goToPrev() {
+        goToIndex(currentIndex - 1);
+    }
+    
+    function goToNext() {
+        goToIndex(currentIndex + 1);
+    }
+    
+    prevBtn.addEventListener('click', goToPrev);
+    nextBtn.addEventListener('click', goToNext);
+ </script>
+ <!--FIN DEL JAVASCRIP DEL CARRUSEL-->
+
+      <div class="title">
+      <h1>Beneficios de BIPARCK:</h1>
+      <img  class="beneficios-img"  src="Img/Logo2.jpg" alt="">
+      </div>
+
+      <div class="cajam">
+        <div class="caja">
+          <h2 class="titulos"><strong>Reducción de Congestiones Vehiculares:</strong><br></h1>
+          Facilita a los conductores la búsqueda eficiente de estacionamiento,<br>
+          reduciendo la necesidad de circular innecesariamente en busca de<br>
+          espacios libres.
+      </div>
+      <div class="caja">
+        <h2 class="titulos"><strong>Ahorro de Tiempo y Combustible:</strong><br></h2>
+          Los conductores ahorran tiempo al encontrar rápidamente 
+          estacionamiento en lugar de dar vueltas en busca de un espacio libre.<br>
+          Disminuye el consumo de combustible al reducir el tiempo que 
+          los conductores pasan buscando estacionamiento.
+      </div>
+      <div class="caja">
+        <h2 class="titulos"><strong>Mejora de la Seguridad Vial:</strong><br></h2>
+          Reduce el riesgo de accidentes al minimizar la 
+          circulación errática de vehículos en busca de estacionamiento.<br>
+          Mejora la seguridad peatonal al disminuir el tráfico en áreas congestionadas.
+        </div>
+        </div>
+
+        <!--Seccion2 -->
+        <div class="seccion2">
+          <div class="titulo2">
+            <h1>¿Por qué elegirnos?</h1>
+          </div>
+          <div class="eligenos">
+            <p>Elegirnos como tu empresa de soluciones para el desatasco y desatranco es optar 
+              por un servicio integral y altamente eficiente. Nuestra empresa se destaca por 
+              la combinación de experiencia, tecnología avanzada y un equipo altamente capacitado, 
+              lo que garantiza respuestas rápidas y resultados efectivos en situaciones de taponamiento.</p>
+
+          </div>
+           
+
+              <div id="nuestras">
+                <div class="mision">
+                  <img src="Img/mision9.png" class="img2" alt="" >
+                  <h2 class="titulo-mision"><strong>Misión:</strong><br></h1>
+                  Facilita a los conductores la búsqueda eficiente de estacionamiento,<br>
+                  reduciendo la necesidad de circular innecesariamente en busca de<br>
+                  espacios libres.
+              </div>
+              <div class="mision">
+                <img src="Img/mision.png" alt="vision" width="">
+                <h2 class="titulo-mision">Visión:</h2>
+                  <p>Liderar la transformación de la movilidad urbana en la República Dominicana 
+                    con soluciones tecnológicas, buscando ciudades más accesibles y sostenibles. 
+                    Queremos ser referentes en innovación para mejorar la calidad de vida y la armonía 
+                    entre movilidad, medio ambiente y seguridad vial.</p>
+              </div>
+              <div class="mision">
+                <img class="Valores-img" src="Img/valores1.png" alt="valores" width="180" height="180">
+                <h2 class="titulo-mision">Valores:</h2>
+                  <p>Buscamos constantemente soluciones creativas y tecnológicas para abordar los
+                     desafíos de movilidad, impulsando el progreso y la mejora continua.</p>
+                </div>
+              </div>
+        </div>
+        <!--Seccion3 -->
+        <div >
+          <img class="logoblack" src="Img/47.jpg" alt="">
+        </div>
+        <div class="seccion3">
+            <div class="titulo3">
+              <h1>Testimonios de los clientes</h1>
+            </div>
+            <div class="contenedor-testimonio">
+              <div class="test">
+                <div class="img-test">
+                  <img src="Img/Alex.png" alt="" width="80" height="80">
+                </div>
+                  <p>He estado usando este software durante varios meses y ha transformado 
+                  completamente la forma en la cual me estaciono. Es fácil de usar y tiene 
+                  todas las características que necesito para ganar tiempo.</p>
+                <div class="names">
+                  <h2>Alexander Hipp, Straws Inc</h2>
+                </div>
+              </div>
+              <div class="test">
+                <div class="img-test">
+                  <img src="Img/Court.png" alt="" width="80" height="80">
+                </div>
+                  <p>Dudé a la hora de cambiar a una nueva plataforma de software, pero estoy muy
+                   contento de haberlo hecho. Este software ha superado todas mis expectativas. 
+                   Es intuitivo y fácil de usar, incluso para alguien que no es un experto en tecnología.</p>
+                <div class="names">
+                   <h2>Courtney Phill, Golstra Inc</h2>
+                 </div>
+              </div>
+              </div>
+              <a  href="vermas.html">
+                <h1 class="mas">Ver Más</h1>       
+            </a>
+            </div>
+        
+        <!--Footer-->
+        <footer class="site-footer">
+          <div class="container">
+            <div class="row">
+              <div class="col-sm-12 col-md-6">
+                <h6>Acerca De</h6>
+                <p class="text-justify">En nuestro sitio web encontrarás una solución integral para tus necesidades de 
+                  estacionamiento en entornos urbanos. Con nuestro enfoque en la tecnología inteligente y la comodidad del usuario, 
+                  estamos transformando la forma en que las personas se mueven por la ciudad, haciendo que el viaje sea más fluido y
+                   agradable para todos. ¡Únete a nosotros en el camino hacia un futuro de movilidad inteligente y sostenible!</p>
+              </div>
+    
+              <div class="col-xs-6 col-md-3">
+                <h6>Otros Links</h6>
+                <ul class="footer-links">
+                  <li><a href="http://scanfcode.com/about/">Acerda De</a></li>
+                  <li><a href="http://scanfcode.com/contact/">Contactános</a></li>
+                  <li><a href="http://scanfcode.com/privacy-policy/">Politica de Privacidad</a></li>
+                </ul>
+              </div>
+            </div>
+            <hr>
+          </div>
+          <div class="container">
+            <div class="row">
+              <div class="col-md-8 col-sm-6 col-xs-12">
+                <p class="copyright-text">Copyright &copy; 2024 A by BIPARK.
+                  <p>Busqueda y identificacion de parqueos</p>
+                  
+                </p>
+                <img src="Img/Logo.png" class="logofooter" alt="">
+              </div>
+    
+              <div class="col-md-4 col-sm-6 col-xs-12">
+                <ul class="social-icons">
+                  <li><a class="facebook" href="#"><i class="fa-fa-facebook"></i></a></li>
+                  <li><a class="twitter" href="#"><i class="fa-fa-twitter"></i></a></li>
+                  <li><a class="dribbble" href="https://www.instagram.com/biye_parck?igsh=MXFnb2dtejJ0cDR6ag== "><i class="fa-fa-dribbble"></i></a></li>
+                  <li><a class="linkedin" href="#"><i class="fa-fa-linkedin"></i></a></li>   
+                </ul>
+              </div>
+            </div>
+          </div>
+    </footer>
+
+</body>
+</html>

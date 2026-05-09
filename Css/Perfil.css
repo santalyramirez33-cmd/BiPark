@@ -1,0 +1,268 @@
+* {
+    margin: 0%;
+    font-family: 'Arial';
+    color: #fff;
+}
+
+body::-webkit-scrollbar {
+    width: 7px;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: #FF6F06;
+    border-radius: 10px;
+}
+
+.regresar{
+    position: absolute;
+    
+    font-size: 36px;
+    top: 20px;
+    left: 1350px;
+    z-index: 1;
+    text-decoration: none;
+   
+}
+
+/* From Uiverse.io by vinodjangid07 */ 
+.Btn {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    width: 45px;
+    height: 45px;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition-duration: .3s;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    background: transparent;
+    border: 2px solid #FF6F06(255, 153, 0) ;
+    backdrop-filter: blur(20px) ;
+  }
+  
+  /* plus sign */
+  .sign {
+    width: 100%;
+    transition-duration: .3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .sign svg {
+    width: 17px;
+  }
+  
+  .sign svg path {
+    fill: white;
+  }
+  /* text */
+  .text {
+    position: absolute;
+    right: 0%;
+    width: 0%;
+    opacity: 0;
+    color: white;
+    font-size: 1.2em;
+    font-weight: 600;
+    transition-duration: .3s;
+  }
+  /* hover effect on button width */
+  .Btn:hover {
+    width: 125px;
+    border-radius: 40px;
+    transition-duration: .3s;
+  }
+  
+  .Btn:hover .sign {
+    width: 30%;
+    transition-duration: .3s;
+    padding-left: 20px;
+  }
+  /* hover effect button's text */
+  .Btn:hover .text {
+    opacity: 1;
+    width: 70%;
+    transition-duration: .3s;
+    padding-right: 10px;
+  }
+  /* button click effect*/
+  .Btn:active {
+    transform: translate(2px ,2px);
+  }
+.container {
+    height: 300px;
+    width: 300px;
+    border-radius: 10px;
+    box-shadow: 4px 4px 30px rgba(0, 0, 0, .2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    gap: 5px;
+    background-color: rgba(0, 110, 255, 0.041);
+}
+
+.regresar:hover {
+    color: #FF6F06;
+  }
+
+
+.cuadro {
+    width: 1000px;
+    height: 500px;
+    background-color: #FF6F06;
+    position: absolute;
+    border-radius: 0px;
+    /* Ajusta el valor para redondear más o menos las esquinas */
+}
+
+.cuadro1 {
+    width: 100%;
+    height: 100%;
+    background-color: #056B8B;
+    top: 0%;
+    position: relative;
+    z-index: 1;
+    border-radius: 400px 0px 0px 0px;
+    /* Ajusta el valor para redondear más o menos las esquinas */
+}
+
+
+.contenedor {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    left: 0px;
+}
+
+.header {
+    flex: 1;
+    width: 100%;
+    border: 2px dashed #F27C19;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.header svg {
+    height: 100px;
+}
+
+.header p {
+    text-align: center;
+    color: white;
+}
+
+.footer {
+    background-color: rgba(16, 118, 251, 0.075);
+    width: 100%;
+    height: 40px;
+    padding: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    color: black;
+    border: none;
+}
+
+.footer svg {
+    height: 130%;
+    fill: #F27C19;
+    background-color: rgba(70, 66, 66, 0.103);
+    border-radius: 50%;
+    padding: 2px;
+    cursor: pointer;
+    box-shadow: 0 2px 30px rgba(0, 0, 0, 0.205);
+}
+
+.footer p {
+    flex: 1;
+    text-align: center;
+}
+
+#file {
+    display: none;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-formulario {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select,
+textarea {
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 40px;
+    font-size: 16px;
+    color: #fff;
+    padding: 20px 45px 20px 20px;
+}
+
+input[type="file"] {
+    padding: 10px;
+}
+
+.grupo-formulario-inline {
+    display: flex;
+    justify-content: space-between;
+}
+
+.grupo-formulario-inline .grupo-formulario {
+    width: 48%;
+}
+
+.acciones-formulario {
+    text-align: center;
+}
+
+button {
+    width: 100%;
+    height: 45px;
+    background: #fff;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    cursor: pointer;
+    color: #333;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+button:hover {
+    background: darkorange;
+    color: #fff;
+    transition: 0.5s;
+}
